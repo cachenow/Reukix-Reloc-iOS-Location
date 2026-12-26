@@ -1,3 +1,5 @@
+> 镜像自 [Reukix/Reloc](https://github.com/Reukix/Reloc)，原仓库更新由 GitHub Actions 自动同步。
+
 <div align="center">
   <img src="docs/icon.png" alt="Reloc Icon" width="96" height="96" />
   <h1>Reloc</h1>
